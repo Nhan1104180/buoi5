@@ -1,0 +1,14 @@
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\bin\Debug\net9.0\lstNumber.exe
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\bin\Debug\net9.0\lstNumber.deps.json
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\bin\Debug\net9.0\lstNumber.runtimeconfig.json
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\bin\Debug\net9.0\lstNumber.dll
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\bin\Debug\net9.0\lstNumber.pdb
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.AssemblyInfoInputs.cache
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.AssemblyInfo.cs
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.csproj.CoreCompileInputs.cache
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.dll
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\refint\lstNumber.dll
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.pdb
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\lstNumber.genruntimeconfig.cache
+D:\dotnet05\COLLECTION\BT_Nop\lstNumber\obj\Debug\net9.0\ref\lstNumber.dll
